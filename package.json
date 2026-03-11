@@ -1,0 +1,23 @@
+{
+  "name": "somafm-extension-for-roon",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "postinstall": "node scripts/patch-roon-api.js"
+  },
+  "keywords": [
+    "roon",
+    "somafm",
+    "radio"
+  ],
+  "license": "ISC",
+  "description": "ROON extension for browsing SomaFM playlists and playing channels",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-roon-api": "github:roonlabs/node-roon-api",
+    "node-roon-api-browse": "github:roonlabs/node-roon-api-browse",
+    "node-roon-api-status": "github:roonlabs/node-roon-api-status",
+    "node-roon-api-transport": "github:roonlabs/node-roon-api-transport"
+  }
+}

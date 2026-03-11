@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SomaFM for Roon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <h1>SomaFM</h1>
+            <span class="subtitle">for Roon</span>
+        </div>
+        <div class="header-right">
+            <div class="zone-selector">
+                <label for="zone-select">Zone:</label>
+                <select id="zone-select">
+                    <option value="">Not connected</option>
+                </select>
+                <span id="roon-status" class="status-dot disconnected" title="Disconnected"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="channel-list" class="channel-grid">
+            <div class="loading">Loading channels...</div>
+        </div>
+
+        <div id="playlist-panel" class="playlist-panel hidden">
+            <div class="playlist-header">
+                <button id="playlist-back" class="back-btn">&larr; Back</button>
+                <div class="playlist-channel-info">
+                    <img id="playlist-img" src="" alt="">
+                    <div>
+                        <h2 id="playlist-title"></h2>
+                        <p id="playlist-genre"></p>
+                    </div>
+                </div>
+                <button id="playlist-play" class="play-btn">Play</button>
+            </div>
+            <div class="playlist-description">
+                <p id="playlist-desc"></p>
+                <span id="playlist-listeners"></span>
+                <span id="playlist-dj"></span>
+            </div>
+            <div class="playlist-now-playing">
+                <span class="label">Now Playing:</span>
+                <span id="playlist-now"></span>
+            </div>
+            <h3>Recently Played</h3>
+            <div id="playlist-tracks" class="track-list"></div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
